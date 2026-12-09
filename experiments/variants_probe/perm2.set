@@ -1,0 +1,3 @@
+randomization/permutationseed = 2
+randomization/permutevars = TRUE
+randomization/permuteconss = TRUE

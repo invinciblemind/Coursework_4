@@ -1,0 +1,27 @@
+services:
+  coordinator:
+    init: true
+    build:
+      context: .
+      target: coordinator
+    ports:
+      - "127.0.0.1:${POC_PORT:-8765}:8765"
+    environment:
+      LEASE_SECONDS: "${LEASE_SECONDS:-30}"
+    volumes:
+      - queue:/state
+      - ${POC_INPUT_DIR:-./demo}:/inputs:ro
+  worker:
+    build:
+      context: .
+      target: worker
+    init: true
+    depends_on:
+      - coordinator
+    environment:
+      START_DELAY_SECONDS: "${START_DELAY_SECONDS:-0}"
+    volumes:
+      - ${POC_INPUT_DIR:-./demo}:/inputs:ro
+      - ${POC_RESULT_DIR:-./results}:/results
+volumes:
+  queue:

@@ -1,0 +1,41 @@
+# Локальные файлы и кэш Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.zip
+
+# Локальная поставка SCIP
+/.brew/
+/bin/
+/include/
+/lib/
+/share/
+/CHANGELOG
+/INSTALL_RECEIPT.json
+/README_orig.md
+/sbom.spdx.json
+
+# Входы и результаты SCIP, включая старые прогоны
+/inputs/
+/outputs/
+/logs/
+/outs/
+/*.lp
+*.log
+/experiments/**/inputs*/
+/experiments/**/outputs*/
+/experiments/**/logs*/
+/experiments/**/outs/
+/experiments/**/events/
+/experiments/**/*.lp
+
+# Воспроизводимые графики и временные файлы экспериментов
+/plots/
+/gantt/
+/experiments/**/plots/
+/experiments/lag_probe/sub/
+/experiments/lag_probe/out.txt
+/experiments/variants_probe/probe_out.txt
+/graphgen/out/
+/layered_10_1_2_160.png

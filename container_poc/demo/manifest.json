@@ -1,0 +1,38 @@
+[
+  {
+    "id": "demo-01",
+    "input": "demo-01.lp",
+    "settings": "solve.set",
+    "expected_objective": 1
+  },
+  {
+    "id": "demo-02",
+    "input": "demo-02.lp",
+    "settings": "solve.set",
+    "expected_objective": 2
+  },
+  {
+    "id": "demo-03",
+    "input": "demo-03.lp",
+    "settings": "solve.set",
+    "expected_objective": 3
+  },
+  {
+    "id": "demo-04",
+    "input": "demo-04.lp",
+    "settings": "solve.set",
+    "expected_objective": 4
+  },
+  {
+    "id": "demo-05",
+    "input": "demo-05.lp",
+    "settings": "solve.set",
+    "expected_objective": 5
+  },
+  {
+    "id": "demo-06",
+    "input": "demo-06.lp",
+    "settings": "solve.set",
+    "expected_objective": 6
+  }
+]
