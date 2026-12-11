@@ -19,10 +19,11 @@ import math
 # Папка с json-расписаниями ЖА (EFT) - сюда впишите путь. Файлы: <GREEDY_DIR>/<имя графа с P и M>.json,
 # например layered_10_1_2_162.json, формат как читает finding_M_and_P.py (поле 'makespan').
 # Можно переопределить флагом --greedy-dir. Если папка пуста или json нет - UB = сумма длительностей.
-GREEDY_DIR = 'best'
+GREEDY_DIR = str(Path(__file__).resolve().with_name("best3"))
 
 # Сиды случайных перестановок -> упорядочения rand<сид> (суффикс файла _rand<сид>_input.lp)
-RANDOM_SEEDS = sorted([2, 5, 7, 11, 12, 21, 42, 67, 99, 256, 993] + [3, 4, 8, 13, 16, 32, 36, 47, 49, 64, 128, 512, 911, 999, 1000, 1024])
+# RANDOM_SEEDS = sorted([2, 5, 7, 11, 12, 21, 42, 67, 99, 256, 993] + [3, 4, 8, 13, 16, 32, 36, 47, 49, 64, 128, 512, 911, 999, 1000, 1024])
+RANDOM_SEEDS = sorted([2, 11, 42, 256, 999])
 SORTS = ["default", "tiers", "reverse_tiers", "up_right", "down_left"] + [f"rand{sd}" for sd in RANDOM_SEEDS]
 
 WARN_LOG = None  # путь к логу предупреждений об UB, задаётся в __main__

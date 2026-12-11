@@ -3,10 +3,10 @@ import shutil
 import time
 
 prev_p = 'P = 2'
-prev_m = 'M = 381'
+prev_m = 'M = 382'
 
 # directory = '/Users/maxbig/Coursework_multiprocessing/Coursework/LP/experiments/data_lp/mix22'
-directory = '/Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/claude_mix'
+directory = '/Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/gpt_mix'
 
 files = sorted(os.listdir(directory))
 if '.DS_Store' in files:
@@ -40,7 +40,11 @@ for graph_name in files:
     
     # os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/claude_mix_2/inputs/new_no_tr_no_tb_makespan_lb/order/ --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
     # os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/claude_mix_2/inputs/new_tr_no_tb_makespan_lb/order/ -tr --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
-    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/claude_mix_2/inputs/new_no_tr_tb_makespan_lb/order/ -tb --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
-    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/claude_mix_2/inputs/new_tr_tb_makespan_lb/order/ -tr -tb --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
+    
+    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/gpt_mix/inputs/new_no_tr_tb_makespan_lb/order/ -tb --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
+    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/gpt_mix/inputs/new_tr_tb_makespan_lb/order/ -tr -tb --skip-existing --makespan-lb-file experiments/claude_mix_2/makespan_lb.json')
+    
+    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/gpt_mix/inputs/new_no_tr_tb/order/ -tb --skip-existing')
+    os.system('python3 /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/make_input_times_step3.py -i ' + directory + '/' + graph_name + ' -o /Users/maxbig/SCIP/SCIPOptSuite-9.2.1-Linux/experiments/gpt_mix/inputs/new_tr_tb/order/ -tr -tb --skip-existing')
     
     # qq = input()
